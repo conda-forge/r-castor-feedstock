@@ -3,7 +3,7 @@
 
 package:
   name: r-castor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a79c21a50cd3fab705425d5f18c199c536db80e65f79360b32a74fc458a3669b
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
