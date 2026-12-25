@@ -1,18 +1,18 @@
-{% set version = "1.8.8" %}
+{% set version = "1.8.9" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-castor
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/castor_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/castor/castor_{{ version }}.tar.gz
-  sha256: a79c21a50cd3fab705425d5f18c199c536db80e65f79360b32a74fc458a3669b
+  sha256: 951a7c37ffe10daec9f3c25a4b2d0c4a9dd7b1609c882867710d4a06331edad5
 
 build:
-  number: 1
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
